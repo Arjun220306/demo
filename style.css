@@ -1,0 +1,46 @@
+/* Style the body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+  margin: 20px;
+}
+
+/* Headings */
+h1 {
+  color: #333;
+}
+
+/* Paragraphs */
+p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Links */
+a {
+  color: blue;
+  text-decoration: none;
+}
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+/* Image */
+img {
+  border: 2px solid #333;
+  border-radius: 8px;
+  margin: 10px;
+}
+
+/* List */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+li {
+  display: inline-block;
+  margin: 5px 15px;
+  font-weight: bold;
+}
